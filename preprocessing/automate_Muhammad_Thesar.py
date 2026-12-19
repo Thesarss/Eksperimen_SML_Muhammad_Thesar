@@ -1,7 +1,7 @@
 """
 Automasi preprocessing dataset Heart Disease (Kriteria 1 - Skilled).
 
-Alur identik dengan notebook `preprocessing/Eksperimen_Muhammad-Thesar.ipynb`:
+Alur identik dengan notebook `preprocessing/Eksperimen_Muhammad_Thesar.ipynb`:
 1. Data loading dari `heart_disease_raw/heart.csv`
 2. Preprocessing: hapus duplikat, imputasi missing values (median numerik /
    modus kategorikal), capping outlier dengan batas IQR pada fitur numerik
